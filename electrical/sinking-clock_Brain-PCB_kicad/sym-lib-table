@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "sinking-clock") (type "Altium") (uri "/Users/arvid/Documents/TimeSculptures/sinking-clock-main-atp/electrical/sinking-clock.SchLib") (options "") (descr ""))
+)

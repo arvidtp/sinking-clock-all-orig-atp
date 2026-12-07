@@ -83,3 +83,4 @@ scripts/__pycache__/
 *.bak
 *.dwl
 *.dwl2
+electrical/sinking-clock_Brain-PCB_kicad/sinking-clock_Brain-PCB-backups

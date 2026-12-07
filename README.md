@@ -9,7 +9,7 @@
 
 ## System Diagram
 
-![](figures/system-diagrams/system-diagram-v2.png)
+![](figures/system-diagrams/system-diagram-v3.png)
 
 ## Flowcharts
 ### Main Thread

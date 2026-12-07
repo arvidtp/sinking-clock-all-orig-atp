@@ -35,8 +35,6 @@ firmware/.metadata/
 *.m
 
 # Eclipse CDT project files
-.cproject
-.project
 .settings/
 
 # Vagrant directory
